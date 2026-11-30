@@ -7,9 +7,10 @@ tagi (z nazwy pliku) i opisy (z plików .txt), a potem zapisuje wszystko
 do `data/zdjecia.json`, z którego korzysta strona.
 
 Konwencja nazw:
-    nazwa_146.jpeg   ->  tagi: 1, 4, 6  (każda cyfra po ostatnim „_” to jeden tag)
-    nazwa_146.txt    ->  opis zdjęcia (zwykły tekst, UTF-8)
+    nazwa_adk.jpeg   ->  tagi: a, d, k  (każda litera po ostatnim „_” to jeden tag)
+    nazwa_adk.txt    ->  opis zdjęcia (zwykły tekst, UTF-8)
     (opis może też nazywać się po prostu nazwa.txt)
+Kody tagów (litery) i ich nazwy są w config.json.
 
 Uruchomienie (z głównego folderu projektu):
     python3 scripts/build.py
@@ -185,10 +186,13 @@ def rel(p):
     return p.relative_to(ROOT).as_posix()
 
 
-def parse_name(stem):
-    """nazwa_146 -> ("nazwa", ["1", "4", "6"]). Tagi to cyfry po OSTATNIM podkreślniku."""
+def parse_name(stem, codes):
+    """nazwa_adk -> ("nazwa", ["a", "d", "k"]). Tagi to znaki po OSTATNIM podkreślniku.
+    Część po „_” liczy się jako tagi tylko wtedy, gdy każdy jej znak jest kodem tagu
+    z config.json — dzięki temu np. „IMG_2197” nie zostanie odczytane jako tagi."""
     name, sep, tagpart = stem.rpartition(TAG_SEP)
-    if sep and name and tagpart.isdigit():
+    tagpart = tagpart.lower()
+    if sep and name and tagpart and all(ch in codes for ch in tagpart):
         tags = []
         for t in tagpart:
             if t not in tags:
@@ -207,6 +211,8 @@ def find_description(jpg, name):
 def main():
     config = json.loads(CONFIG.read_text(encoding="utf-8")) if CONFIG.exists() else {}
     known_tags = set((config.get("tagi") or {}).keys())
+    # kody jednoznakowe (litery a, b, c…); bez config.json — dowolna mała litera
+    single_codes = {t.lower() for t in known_tags if len(t) == 1} or set("abcdefghijklmnopqrstuvwxyz")
 
     # wersje zdjęć z poprzedniego uruchomienia (do wykrywania podmienionych plików)
     previous = {}
@@ -222,12 +228,15 @@ def main():
 
     jpgs = sorted(p for p in SRC.iterdir() if p.suffix.lower() in JPG_EXT and not p.name.startswith("."))
     for jpg in jpgs:
-        name, tags = parse_name(jpg.stem)
+        name, tags = parse_name(jpg.stem, single_codes)
         exif = read_exif(jpg)
         if "lat" not in exif:
             no_gps.append(jpg.name)
             continue
-        unknown.update(t for t in tags if known_tags and t not in known_tags)
+        # literowa końcówka z nieznanym kodem (np. literówka „_abz”) — ostrzeż zamiast cicho pominąć tagi
+        suffix = jpg.stem.rpartition(TAG_SEP)[2]
+        if not tags and TAG_SEP in jpg.stem and suffix.isalpha() and len(suffix) <= 6:
+            unknown.add(jpg.name)
 
         item = {
             "id": name,
@@ -272,7 +281,7 @@ def main():
     if no_gps:
         print(f"! {len(no_gps)} plików bez GPS (pominięte): " + ", ".join(no_gps))
     if unknown:
-        print("! Tagi bez nazwy w config.json: " + ", ".join(sorted(unknown)))
+        print("! Nieznane kody tagów w nazwach (zdjęcia pokazane bez tagów): " + ", ".join(sorted(unknown)))
 
 
 if __name__ == "__main__":

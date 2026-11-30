@@ -166,6 +166,7 @@
       el.addEventListener("click", function (e) { e.stopPropagation(); onPinClick(p); });
       el.addEventListener("keydown", function (e) { if (e.key === "Enter") onPinClick(p); });
       p.marker = new maplibregl.Marker({ element: el }).setLngLat([p.lon, p.lat]);
+      el.setAttribute("aria-label", "Zdjęcie " + p.id); // MapLibre nadpisuje etykietę na „Map marker”
       p.onMap = false;
     });
 

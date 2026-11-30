@@ -15,45 +15,53 @@
     ]
   },
   "tagi": {
-    "0": {
-      "nazwa": "przedept",
+    "a": {
+      "nazwa": "drapieżność",
       "kolor": "#F6C6C7"
     },
-    "1": {
-      "nazwa": "dekonstrukcja",
+    "b": {
+      "nazwa": "dziwnota",
       "kolor": "#FAD9B8"
     },
-    "2": {
-      "nazwa": "produktywność",
+    "c": {
+      "nazwa": "nieprzewidywalne",
       "kolor": "#F6EBA9"
     },
-    "3": {
-      "nazwa": "anarchia",
+    "d": {
+      "nazwa": "nielegalne",
       "kolor": "#D3EDBE"
     },
-    "4": {
-      "nazwa": "automatyzacja",
+    "e": {
+      "nazwa": "nieplanowanie",
       "kolor": "#B9E6D8"
     },
-    "5": {
-      "nazwa": "geopolityka",
+    "f": {
+      "nazwa": "szaleństwo",
       "kolor": "#BFDDF5"
     },
-    "6": {
-      "nazwa": "post–",
+    "g": {
+      "nazwa": "rozpad",
       "kolor": "#CFCBF4"
     },
-    "7": {
-      "nazwa": "deficyt",
+    "h": {
+      "nazwa": "roślinność ruderalna",
       "kolor": "#EBC9EF"
     },
-    "8": {
-      "nazwa": "suwerenność",
+    "i": {
+      "nazwa": "nieużytek miejski",
       "kolor": "#F4CFDF"
     },
-    "9": {
-      "nazwa": "adaptacja",
+    "j": {
+      "nazwa": "recykling",
       "kolor": "#DDE3BF"
+    },
+    "k": {
+      "nazwa": "anarchia",
+      "kolor": "#C9E4F0"
+    },
+    "l": {
+      "nazwa": "bunt",
+      "kolor": "#F2D6C9"
     }
   }
 }

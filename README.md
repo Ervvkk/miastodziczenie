@@ -26,23 +26,32 @@ data/                 (generowane automatycznie: zdjecia.json, miniatury, podgl�
 ### 1. Nazwa pliku = tagi
 
 ```
-nazwa_146.jpeg
+nazwa_adk.jpeg
 ```
 
 - przed ostatnim podkreślnikiem `_` jest nazwa zdjęcia (bez spacji i polskich znaków),
-- po nim są cyfry tagów pisane jedna za drugą, a każda cyfra to jeden tag (0–9).
+- po nim są litery tagów pisane jedna za drugą (maksymalnie 3), a każda litera to jeden tag.
 
-Przykład: `IMG2197_256.jpeg` to zdjęcie z tagami 2, 5 i 6.
+Przykład: `IMG2197_ehi.jpeg` to zdjęcie z tagami e, h, i (nieplanowanie, roślinność ruderalna, nieużytek miejski).
 
-Część po ostatnim `_` jest zawsze czytana jako tagi. Dlatego nazwa zdjęcia nie powinna sama kończyć się na `_liczba`: zamiast `IMG_2197_256` pisz `IMG2197_256`. Zdjęcie bez tagów to po prostu `nazwa.jpeg`.
+| kod | tag | kod | tag |
+|---|---|---|---|
+| a | drapieżność | g | rozpad |
+| b | dziwnota | h | roślinność ruderalna |
+| c | nieprzewidywalne | i | nieużytek miejski |
+| d | nielegalne | j | recykling |
+| e | nieplanowanie | k | anarchia |
+| f | szaleństwo | l | bunt |
+
+Część po ostatnim `_` jest czytana jako tagi tylko wtedy, gdy składa się wyłącznie z liter tagów (a–l). Dlatego `IMG_2197.jpeg` to zdjęcie bez tagów. Uwaga na nazwy kończące się słowem z samych tych liter, np. `spacer_lab` zostanie odczytane jako tagi l, a, b. Jeśli w końcówce trafi się literówka (np. `_abz`), skrypt to zgłosi, a zdjęcie pokaże się bez tagów.
 
 Zdjęcie musi mieć w metadanych lokalizację GPS (iPhone/Android zapisują ją, jeśli w aparacie włączona jest lokalizacja). Pliki bez GPS są pomijane, a skrypt wypisuje ich listę.
 
 ### 2. Opis = plik .txt o tej samej nazwie
 
 ```
-IMG2197_256.jpeg
-IMG2197_256.txt     ← zwykły tekst, kodowanie UTF-8
+IMG2197_ehi.jpeg
+IMG2197_ehi.txt     ← zwykły tekst, kodowanie UTF-8
 ```
 
 Opis może też nazywać się samym identyfikatorem (`IMG2197.txt`). Wtedy przy zmianie tagów wystarczy przemianować sam plik JPG.
@@ -51,13 +60,13 @@ Opis może też nazywać się samym identyfikatorem (`IMG2197.txt`). Wtedy przy 
 
 ```json
 "tagi": {
-  "0": { "nazwa": "przedept",      "kolor": "#F6C6C7" },
-  "1": { "nazwa": "dekonstrukcja", "kolor": "#FAD9B8" },
+  "a": { "nazwa": "drapieżność", "kolor": "#F6C6C7" },
+  "b": { "nazwa": "dziwnota",    "kolor": "#FAD9B8" },
   ...
 }
 ```
 
-Kod (lewa strona, jedna cyfra 0–9) występuje w nazwach plików. `nazwa` wyświetla się na stronie, a `kolor` (dowolny kolor CSS) to kolor przycisku tagu. Nazwy można zmieniać w dowolnej chwili bez ruszania plików. Kolejność w `config.json` to kolejność przycisków na stronie.
+Kod (lewa strona, jedna litera) występuje w nazwach plików. `nazwa` wyświetla się na stronie, a `kolor` (dowolny kolor CSS) to kolor przycisku tagu. Nazwy i kolory można zmieniać w dowolnej chwili bez ruszania plików. Nowy tag to nowa litera (m, n, o…) dopisana do listy. Kolejność w `config.json` to kolejność przycisków na stronie.
 
 ### 4. Wgranie na GitHub
 
@@ -66,7 +75,7 @@ Kod (lewa strona, jedna cyfra 0–9) występuje w nazwach plików. `nazwa` wyśw
 **Co musi spełniać każde zdjęcie:**
 - format **JPG/JPEG**. Zdjęcia HEIC z iPhone'a trzeba najpierw wyeksportować do JPG (np. w aplikacji Zdjęcia na Macu: *Plik → Eksportuj*),
 - **lokalizacja GPS w metadanych**. Uwaga: WhatsApp, Messenger, Instagram i część maili usuwają lokalizację, a przy AirDropie i udostępnianiu z iPhone'a trzeba ją włączyć w *Opcjach*. Najpewniej przesyłać pliki oryginalne (kabel, iCloud, Dysk Google),
-- nazwa w formacie `nazwa_146.jpeg` oraz opcjonalny `nazwa_146.txt`.
+- nazwa w formacie `nazwa_adk.jpeg` oraz opcjonalny `nazwa_adk.txt`.
 
 Zdjęcia bez GPS nie pojawią się na mapie. Ich listę widać w zakładce *Actions* w logu kroku „Zbuduj bazę zdjęć”.
 
