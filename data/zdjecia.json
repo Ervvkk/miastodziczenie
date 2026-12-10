@@ -320,6 +320,22 @@
       "podglad": "data/podglady/foto32_fa.jpg?v=f0d6cf0e65"
     },
     {
+      "id": "foto36",
+      "plik": "zdjecia/foto36_efc.jpeg",
+      "tagi": [
+        "e",
+        "f",
+        "c"
+      ],
+      "opis": "Nie spodziewałam się tego stworzenia w metrze, a już na pewno nie na człowieku.",
+      "lat": 52.263306,
+      "lon": 21.046147,
+      "data": "2026-12-08",
+      "wersja": "d21dae13c4",
+      "miniatura": "data/miniatury/foto36_efc.jpg?v=d21dae13c4",
+      "podglad": "data/podglady/foto36_efc.jpg?v=d21dae13c4"
+    },
+    {
       "id": "foto37",
       "plik": "zdjecia/foto37_k.jpeg",
       "tagi": [
