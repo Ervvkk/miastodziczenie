@@ -61,5 +61,10 @@ jobs:
         with:
           path: .
 
+      # GitHub czasem pokazuje wgrany pakiet z opóźnieniem – bez tej pauzy
+      # deploy-pages kończy się błędem „No artifacts named github-pages”
+      - name: Poczekaj na pakiet
+        run: sleep 20
+
       - id: deploy
         uses: actions/deploy-pages@v4
