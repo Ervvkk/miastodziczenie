@@ -187,6 +187,35 @@
       "podglad": "data/podglady/foto20_ldk.jpg?v=228255855b"
     },
     {
+      "id": "foto21",
+      "plik": "zdjecia/foto21_akc.jpeg",
+      "tagi": [
+        "a",
+        "k",
+        "c"
+      ],
+      "opis": "",
+      "lat": 52.332389,
+      "lon": 20.941494,
+      "wersja": "f76335e1a9",
+      "miniatura": "data/miniatury/foto21_akc.jpg?v=f76335e1a9",
+      "podglad": "data/podglady/foto21_akc.jpg?v=f76335e1a9"
+    },
+    {
+      "id": "foto22",
+      "plik": "zdjecia/foto22_fk.jpeg",
+      "tagi": [
+        "f",
+        "k"
+      ],
+      "opis": "",
+      "lat": 52.319528,
+      "lon": 20.953572,
+      "wersja": "f5cc44d836",
+      "miniatura": "data/miniatury/foto22_fk.jpg?v=f5cc44d836",
+      "podglad": "data/podglady/foto22_fk.jpg?v=f5cc44d836"
+    },
+    {
       "id": "foto23",
       "plik": "zdjecia/foto23_g.jpeg",
       "tagi": [
