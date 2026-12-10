@@ -349,6 +349,22 @@
       "podglad": "data/podglady/foto38_de.jpg?v=178611f80c"
     },
     {
+      "id": "foto39",
+      "plik": "zdjecia/foto39_fkd.jpeg",
+      "tagi": [
+        "f",
+        "k",
+        "d"
+      ],
+      "opis": "wyznania miłości na ścianach są zawsze jakąś formą dzikości",
+      "lat": 52.252839,
+      "lon": 21.041969,
+      "data": "2026-12-08",
+      "wersja": "baeb6e4443",
+      "miniatura": "data/miniatury/foto39_fkd.jpg?v=baeb6e4443",
+      "podglad": "data/podglady/foto39_fkd.jpg?v=baeb6e4443"
+    },
+    {
       "id": "foto40",
       "plik": "zdjecia/foto40_hgi.jpeg",
       "tagi": [
@@ -377,6 +393,22 @@
       "wersja": "6b88587c6b",
       "miniatura": "data/miniatury/foto41_a.jpg?v=6b88587c6b",
       "podglad": "data/podglady/foto41_a.jpg?v=6b88587c6b"
+    },
+    {
+      "id": "foto42",
+      "plik": "zdjecia/foto42_bcj.jpeg",
+      "tagi": [
+        "b",
+        "c",
+        "j"
+      ],
+      "opis": "",
+      "lat": 52.142028,
+      "lon": 21.040389,
+      "data": "2026-10-31",
+      "wersja": "82221536af",
+      "miniatura": "data/miniatury/foto42_bcj.jpg?v=82221536af",
+      "podglad": "data/podglady/foto42_bcj.jpg?v=82221536af"
     },
     {
       "id": "foto43",
