@@ -1,244 +1,596 @@
 {
   "zdjecia": [
     {
-      "id": "IMG2197",
-      "plik": "zdjecia/IMG2197_ehi.jpeg",
-      "tagi": [
-        "e",
-        "h",
-        "i"
-      ],
-      "opis": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer in mauris eu nibh euismod gravida.",
-      "lat": 52.266231,
-      "lon": 20.974925,
-      "data": "2026-03-04",
-      "wersja": "546ba22bb8",
-      "miniatura": "data/miniatury/IMG2197_ehi.jpg?v=546ba22bb8",
-      "podglad": "data/podglady/IMG2197_ehi.jpg?v=546ba22bb8"
-    },
-    {
-      "id": "IMG2322",
-      "plik": "zdjecia/IMG2322_cfk.jpeg",
-      "tagi": [
-        "c",
-        "f",
-        "k"
-      ],
-      "opis": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-      "lat": 52.231675,
-      "lon": 21.016572,
-      "data": "2026-03-23",
-      "wersja": "7038c4ab28",
-      "miniatura": "data/miniatury/IMG2322_cfk.jpg?v=7038c4ab28",
-      "podglad": "data/podglady/IMG2322_cfk.jpg?v=7038c4ab28"
-    },
-    {
-      "id": "IMG2354",
-      "plik": "zdjecia/IMG2354_afg.jpeg",
-      "tagi": [
-        "a",
-        "f",
-        "g"
-      ],
-      "opis": "Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-      "lat": 52.266308,
-      "lon": 20.975125,
-      "data": "2026-03-26",
-      "wersja": "f666d4a597",
-      "miniatura": "data/miniatury/IMG2354_afg.jpg?v=f666d4a597",
-      "podglad": "data/podglady/IMG2354_afg.jpg?v=f666d4a597"
-    },
-    {
-      "id": "IMG2376",
-      "plik": "zdjecia/IMG2376_ehl.jpeg",
-      "tagi": [
-        "e",
-        "h",
-        "l"
-      ],
-      "opis": "Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "lat": 52.236817,
-      "lon": 21.024569,
-      "data": "2026-03-28",
-      "wersja": "d47a6c9826",
-      "miniatura": "data/miniatury/IMG2376_ehl.jpg?v=d47a6c9826",
-      "podglad": "data/podglady/IMG2376_ehl.jpg?v=d47a6c9826"
-    },
-    {
-      "id": "IMG2398",
-      "plik": "zdjecia/IMG2398_djl.jpeg",
+      "id": "foto02",
+      "plik": "zdjecia/foto02_dil.jpeg",
       "tagi": [
         "d",
-        "j",
+        "i",
         "l"
       ],
-      "opis": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-      "lat": 52.236933,
-      "lon": 21.024511,
-      "data": "2026-03-31",
-      "wersja": "cca1445be3",
-      "miniatura": "data/miniatury/IMG2398_djl.jpg?v=cca1445be3",
-      "podglad": "data/podglady/IMG2398_djl.jpg?v=cca1445be3"
+      "opis": "Szaber Bowl - skatepark na terenie pustostanu, wybudowany rękoma jego użytkowników. Dziś niestety opuszczony.",
+      "lat": 52.233353,
+      "lon": 21.028478,
+      "data": "2026-11-16",
+      "wersja": "198ba34892",
+      "miniatura": "data/miniatury/foto02_dil.jpg?v=198ba34892",
+      "podglad": "data/podglady/foto02_dil.jpg?v=198ba34892"
     },
     {
-      "id": "IMG2407",
-      "plik": "zdjecia/IMG2407_aij.jpeg",
+      "id": "foto05",
+      "plik": "zdjecia/foto05_fcj.jpeg",
       "tagi": [
-        "a",
-        "i",
+        "f",
+        "c",
         "j"
       ],
-      "opis": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "lat": 52.231633,
-      "lon": 21.016717,
-      "data": "2026-04-01",
-      "wersja": "40c9d2d870",
-      "miniatura": "data/miniatury/IMG2407_aij.jpg?v=40c9d2d870",
-      "podglad": "data/podglady/IMG2407_aij.jpg?v=40c9d2d870"
+      "opis": "Dzielnik osiedlowy rzeczy lekko zdziczałe czekają na ponowne oswojenie",
+      "lat": 52.267686,
+      "lon": 20.979897,
+      "data": "2026-11-14",
+      "wersja": "e1d2cd331c",
+      "miniatura": "data/miniatury/foto05_fcj.jpg?v=e1d2cd331c",
+      "podglad": "data/podglady/foto05_fcj.jpg?v=e1d2cd331c"
     },
     {
-      "id": "IMG2573",
-      "plik": "zdjecia/IMG2573_cfh.jpeg",
+      "id": "foto06",
+      "plik": "zdjecia/foto06_cbf.jpeg",
       "tagi": [
         "c",
-        "f",
-        "h"
-      ],
-      "opis": "Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      "lat": 52.26685,
-      "lon": 20.973725,
-      "data": "2026-04-17",
-      "wersja": "3f059ba887",
-      "miniatura": "data/miniatury/IMG2573_cfh.jpg?v=3f059ba887",
-      "podglad": "data/podglady/IMG2573_cfh.jpg?v=3f059ba887"
-    },
-    {
-      "id": "IMG2654",
-      "plik": "zdjecia/IMG2654_cdf.jpeg",
-      "tagi": [
-        "c",
-        "d",
+        "b",
         "f"
       ],
-      "opis": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "lat": 52.242836,
-      "lon": 21.025586,
-      "data": "2026-04-27",
-      "wersja": "4983e2e714",
-      "miniatura": "data/miniatury/IMG2654_cdf.jpg?v=4983e2e714",
-      "podglad": "data/podglady/IMG2654_cdf.jpg?v=4983e2e714"
+      "opis": "Pięć żołędzi i hipopotam na zjeżdżalni placu zabaw - rzadko spotykane połączenie",
+      "lat": 52.2673,
+      "lon": 20.978806,
+      "data": "2026-11-14",
+      "wersja": "3c7d003f9d",
+      "miniatura": "data/miniatury/foto06_cbf.jpg?v=3c7d003f9d",
+      "podglad": "data/podglady/foto06_cbf.jpg?v=3c7d003f9d"
     },
     {
-      "id": "IMG5334",
-      "plik": "zdjecia/IMG5334_adj.jpeg",
+      "id": "foto07",
+      "plik": "zdjecia/foto07_dlk.jpeg",
       "tagi": [
-        "a",
         "d",
-        "j"
-      ],
-      "opis": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-      "lat": 52.232156,
-      "lon": 21.010761,
-      "data": "2026-09-23",
-      "wersja": "52dfc8d396",
-      "miniatura": "data/miniatury/IMG5334_adj.jpg?v=52dfc8d396",
-      "podglad": "data/podglady/IMG5334_adj.jpg?v=52dfc8d396"
-    },
-    {
-      "id": "IMG5407",
-      "plik": "zdjecia/IMG5407_bfi.jpeg",
-      "tagi": [
-        "b",
-        "f",
-        "i"
-      ],
-      "opis": "Integer in mauris eu nibh euismod gravida. Curabitur pretium tincidunt lacus, nulla gravida orci a odio.",
-      "lat": 52.266158,
-      "lon": 20.974739,
-      "data": "2026-09-30",
-      "wersja": "08ff173eff",
-      "miniatura": "data/miniatury/IMG5407_bfi.jpg?v=08ff173eff",
-      "podglad": "data/podglady/IMG5407_bfi.jpg?v=08ff173eff"
-    },
-    {
-      "id": "IMG5545",
-      "plik": "zdjecia/IMG5545_bgk.jpeg",
-      "tagi": [
-        "b",
-        "g",
+        "l",
         "k"
       ],
-      "opis": "Integer in mauris eu nibh euismod gravida. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-      "lat": 52.250828,
-      "lon": 20.974797,
-      "data": "2026-10-13",
-      "wersja": "43e0bf6753",
-      "miniatura": "data/miniatury/IMG5545_bgk.jpg?v=43e0bf6753",
-      "podglad": "data/podglady/IMG5545_bgk.jpg?v=43e0bf6753"
+      "opis": "Nurek wyciąga warszawską syrenkę z wody, po co?",
+      "lat": 52.239772,
+      "lon": 21.033494,
+      "data": "2026-10-19",
+      "wersja": "44b117103e",
+      "miniatura": "data/miniatury/foto07_dlk.jpg?v=44b117103e",
+      "podglad": "data/podglady/foto07_dlk.jpg?v=44b117103e"
     },
     {
-      "id": "IMG5742",
-      "plik": "zdjecia/IMG5742_ail.jpeg",
+      "id": "foto08",
+      "plik": "zdjecia/foto08_fec.jpeg",
       "tagi": [
-        "a",
-        "i",
+        "f",
+        "e",
+        "c"
+      ],
+      "opis": "Dziki!! Na sadach żoliborskich (pierwszy raz widziałem dzika tak blisko!)",
+      "lat": 52.267069,
+      "lon": 20.971111,
+      "data": "2026-10-19",
+      "wersja": "9ad8f10de1",
+      "miniatura": "data/miniatury/foto08_fec.jpg?v=9ad8f10de1",
+      "podglad": "data/podglady/foto08_fec.jpg?v=9ad8f10de1"
+    },
+    {
+      "id": "foto09",
+      "plik": "zdjecia/foto09_fkl.jpeg",
+      "tagi": [
+        "f",
+        "k",
         "l"
       ],
-      "opis": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.",
-      "lat": 52.226422,
-      "lon": 20.997361,
-      "data": "2026-11-03",
-      "wersja": "4a05335928",
-      "miniatura": "data/miniatury/IMG5742_ail.jpg?v=4a05335928",
-      "podglad": "data/podglady/IMG5742_ail.jpg?v=4a05335928"
+      "opis": "Usuwanie grafitti spod kładki",
+      "lat": 52.240894,
+      "lon": 21.031531,
+      "data": "2026-11-18",
+      "wersja": "9359bd93b5",
+      "miniatura": "data/miniatury/foto09_fkl.jpg?v=9359bd93b5",
+      "podglad": "data/podglady/foto09_fkl.jpg?v=9359bd93b5"
     },
     {
-      "id": "IMG5752",
-      "plik": "zdjecia/IMG5752_bdg.jpeg",
+      "id": "foto23",
+      "plik": "zdjecia/foto23_g.jpeg",
       "tagi": [
-        "b",
-        "d",
         "g"
       ],
-      "opis": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Integer in mauris eu nibh euismod gravida.",
-      "lat": 52.234117,
-      "lon": 21.017828,
-      "data": "2026-11-05",
-      "wersja": "9a7f19411f",
-      "miniatura": "data/miniatury/IMG5752_bdg.jpg?v=9a7f19411f",
-      "podglad": "data/podglady/IMG5752_bdg.jpg?v=9a7f19411f"
+      "opis": "Rozpad schodów znaleziony na mokotowskim podwórku. Możliwe przyczyny: organiczne lub ludzka interwencja.",
+      "lat": 52.204361,
+      "lon": 21.021633,
+      "data": "2026-11-17",
+      "wersja": "d7f0b3a8f9",
+      "miniatura": "data/miniatury/foto23_g.jpg?v=d7f0b3a8f9",
+      "podglad": "data/podglady/foto23_g.jpg?v=d7f0b3a8f9"
     },
     {
-      "id": "IMG5811",
-      "plik": "zdjecia/IMG5811_bgh.jpeg",
+      "id": "foto24",
+      "plik": "zdjecia/foto24_h.jpeg",
       "tagi": [
+        "h"
+      ],
+      "opis": "",
+      "lat": 52.204422,
+      "lon": 21.021733,
+      "data": "2026-11-17",
+      "wersja": "8233f0b8b4",
+      "miniatura": "data/miniatury/foto24_h.jpg?v=8233f0b8b4",
+      "podglad": "data/podglady/foto24_h.jpg?v=8233f0b8b4"
+    },
+    {
+      "id": "foto25",
+      "plik": "zdjecia/foto25_he.jpeg",
+      "tagi": [
+        "h",
+        "e"
+      ],
+      "opis": "Ludzkie wsparcie dzikości",
+      "lat": 52.204472,
+      "lon": 21.021578,
+      "data": "2026-11-17",
+      "wersja": "18e3823fd6",
+      "miniatura": "data/miniatury/foto25_he.jpg?v=18e3823fd6",
+      "podglad": "data/podglady/foto25_he.jpg?v=18e3823fd6"
+    },
+    {
+      "id": "foto26",
+      "plik": "zdjecia/foto26_ed.jpeg",
+      "tagi": [
+        "e",
+        "d"
+      ],
+      "opis": "",
+      "lat": 52.282364,
+      "lon": 20.949033,
+      "data": "2026-07-07",
+      "wersja": "d61cf9ae5c",
+      "miniatura": "data/miniatury/foto26_ed.jpg?v=d61cf9ae5c",
+      "podglad": "data/podglady/foto26_ed.jpg?v=d61cf9ae5c"
+    },
+    {
+      "id": "foto27",
+      "plik": "zdjecia/foto27_dle.jpeg",
+      "tagi": [
+        "d",
+        "l",
+        "e"
+      ],
+      "opis": "",
+      "lat": 52.225719,
+      "lon": 21.012206,
+      "data": "2026-06-11",
+      "wersja": "0d7ab9ec0a",
+      "miniatura": "data/miniatury/foto27_dle.jpg?v=0d7ab9ec0a",
+      "podglad": "data/podglady/foto27_dle.jpg?v=0d7ab9ec0a"
+    },
+    {
+      "id": "foto28",
+      "plik": "zdjecia/foto28_gbj.jpeg",
+      "tagi": [
+        "g",
         "b",
+        "j"
+      ],
+      "opis": "",
+      "lat": 52.184764,
+      "lon": 21.133281,
+      "data": "2020-08-31",
+      "wersja": "15a2ab9a1b",
+      "miniatura": "data/miniatury/foto28_gbj.jpg?v=15a2ab9a1b",
+      "podglad": "data/podglady/foto28_gbj.jpg?v=15a2ab9a1b"
+    },
+    {
+      "id": "foto29",
+      "plik": "zdjecia/foto29_gh.jpeg",
+      "tagi": [
         "g",
         "h"
       ],
-      "opis": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Integer in mauris eu nibh euismod gravida.",
-      "lat": 52.231694,
-      "lon": 21.016664,
-      "data": "2026-11-14",
-      "wersja": "c1978426d5",
-      "miniatura": "data/miniatury/IMG5811_bgh.jpg?v=c1978426d5",
-      "podglad": "data/podglady/IMG5811_bgh.jpg?v=c1978426d5"
+      "opis": "",
+      "lat": 52.286381,
+      "lon": 20.956733,
+      "data": "2026-10-26",
+      "wersja": "e517f30b67",
+      "miniatura": "data/miniatury/foto29_gh.jpg?v=e517f30b67",
+      "podglad": "data/podglady/foto29_gh.jpg?v=e517f30b67"
     },
     {
-      "id": "IMG5835",
-      "plik": "zdjecia/IMG5835_cfi.jpeg",
+      "id": "foto30",
+      "plik": "zdjecia/foto30_f.jpeg",
+      "tagi": [
+        "f"
+      ],
+      "opis": "",
+      "lat": 52.229528,
+      "lon": 21.004272,
+      "data": "2025-10-05",
+      "wersja": "bd32d327e6",
+      "miniatura": "data/miniatury/foto30_f.jpg?v=bd32d327e6",
+      "podglad": "data/podglady/foto30_f.jpg?v=bd32d327e6"
+    },
+    {
+      "id": "foto31",
+      "plik": "zdjecia/foto31_c.jpeg",
+      "tagi": [
+        "c"
+      ],
+      "opis": "",
+      "lat": 52.234372,
+      "lon": 21.034539,
+      "data": "2026-04-11",
+      "wersja": "ea8ed003e7",
+      "miniatura": "data/miniatury/foto31_c.jpg?v=ea8ed003e7",
+      "podglad": "data/podglady/foto31_c.jpg?v=ea8ed003e7"
+    },
+    {
+      "id": "foto32",
+      "plik": "zdjecia/foto32_fa.jpeg",
+      "tagi": [
+        "f",
+        "a"
+      ],
+      "opis": "",
+      "lat": 52.231031,
+      "lon": 21.011972,
+      "data": "2026-09-18",
+      "wersja": "f0d6cf0e65",
+      "miniatura": "data/miniatury/foto32_fa.jpg?v=f0d6cf0e65",
+      "podglad": "data/podglady/foto32_fa.jpg?v=f0d6cf0e65"
+    },
+    {
+      "id": "foto41",
+      "plik": "zdjecia/foto41_a.jpeg",
+      "tagi": [
+        "a"
+      ],
+      "opis": "Sandarium, jako ostoją dzikiej natury",
+      "lat": 52.142097,
+      "lon": 21.039544,
+      "data": "2026-11-06",
+      "wersja": "6b88587c6b",
+      "miniatura": "data/miniatury/foto41_a.jpg?v=6b88587c6b",
+      "podglad": "data/podglady/foto41_a.jpg?v=6b88587c6b"
+    },
+    {
+      "id": "foto43",
+      "plik": "zdjecia/foto43_ek.jpeg",
+      "tagi": [
+        "e",
+        "k"
+      ],
+      "opis": "Przedept przy ul. Nowogrodzkiej 60",
+      "lat": 52.227208,
+      "lon": 21.004581,
+      "data": "2026-12-08",
+      "wersja": "bfa8ed05d2",
+      "miniatura": "data/miniatury/foto43_ek.jpg?v=bfa8ed05d2",
+      "podglad": "data/podglady/foto43_ek.jpg?v=bfa8ed05d2"
+    },
+    {
+      "id": "foto44",
+      "plik": "zdjecia/foto44_ihg.jpeg",
+      "tagi": [
+        "i",
+        "h",
+        "g"
+      ],
+      "opis": "Opuszczony kort na tyłach Warszawianki",
+      "lat": 52.197497,
+      "lon": 21.027981,
+      "data": "2026-11-15",
+      "wersja": "a0873619f4",
+      "miniatura": "data/miniatury/foto44_ihg.jpg?v=a0873619f4",
+      "podglad": "data/podglady/foto44_ihg.jpg?v=a0873619f4"
+    },
+    {
+      "id": "foto45",
+      "plik": "zdjecia/foto45_cd.jpeg",
       "tagi": [
         "c",
-        "f",
+        "d"
+      ],
+      "opis": "",
+      "lat": 52.319828,
+      "lon": 20.951481,
+      "data": "2026-12-08",
+      "wersja": "7c0bf5ec6f",
+      "miniatura": "data/miniatury/foto45_cd.jpg?v=7c0bf5ec6f",
+      "podglad": "data/podglady/foto45_cd.jpg?v=7c0bf5ec6f"
+    },
+    {
+      "id": "foto46",
+      "plik": "zdjecia/foto46_a.jpeg",
+      "tagi": [
+        "a"
+      ],
+      "opis": "osiedlowy karmnik i poidełka dla zwierząt",
+      "lat": 52.320697,
+      "lon": 20.952786,
+      "data": "2026-12-08",
+      "wersja": "695fc8ea0f",
+      "miniatura": "data/miniatury/foto46_a.jpg?v=695fc8ea0f",
+      "podglad": "data/podglady/foto46_a.jpg?v=695fc8ea0f"
+    },
+    {
+      "id": "foto47",
+      "plik": "zdjecia/foto47_bgi.jpeg",
+      "tagi": [
+        "b",
+        "g",
         "i"
       ],
-      "opis": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.",
-      "lat": 52.233314,
-      "lon": 21.028644,
-      "data": "2026-11-16",
-      "wersja": "68d5302302",
-      "miniatura": "data/miniatury/IMG5835_cfi.jpg?v=68d5302302",
-      "podglad": "data/podglady/IMG5835_cfi.jpg?v=68d5302302"
+      "opis": "Ruiny Spółdzielni Usługowo-Handlowej na Wilanowie Niskim",
+      "lat": 52.175239,
+      "lon": 21.086747,
+      "data": "2026-10-24",
+      "wersja": "06cc30e8ae",
+      "miniatura": "data/miniatury/foto47_bgi.jpg?v=06cc30e8ae",
+      "podglad": "data/podglady/foto47_bgi.jpg?v=06cc30e8ae"
+    },
+    {
+      "id": "foto48",
+      "plik": "zdjecia/foto48_he.jpeg",
+      "tagi": [
+        "h",
+        "e"
+      ],
+      "opis": "",
+      "lat": 52.316692,
+      "lon": 20.963458,
+      "data": "2026-12-08",
+      "wersja": "cb2d4bbdc6",
+      "miniatura": "data/miniatury/foto48_he.jpg?v=cb2d4bbdc6",
+      "podglad": "data/podglady/foto48_he.jpg?v=cb2d4bbdc6"
+    },
+    {
+      "id": "foto49",
+      "plik": "zdjecia/foto49_ae.jpeg",
+      "tagi": [
+        "a",
+        "e"
+      ],
+      "opis": "teren zryty przez dziki",
+      "lat": 52.313767,
+      "lon": 20.964919,
+      "data": "2026-12-08",
+      "wersja": "3088edbafe",
+      "miniatura": "data/miniatury/foto49_ae.jpg?v=3088edbafe",
+      "podglad": "data/podglady/foto49_ae.jpg?v=3088edbafe"
+    },
+    {
+      "id": "foto50",
+      "plik": "zdjecia/foto50_dgl.jpeg",
+      "tagi": [
+        "d",
+        "g",
+        "l"
+      ],
+      "opis": "Ruiny Toru Kolarskiego „Orzeł” (teren zamknięty)",
+      "lat": 52.250714,
+      "lon": 21.0729,
+      "data": "2026-02-26",
+      "wersja": "b4c8158c5d",
+      "miniatura": "data/miniatury/foto50_dgl.jpg?v=b4c8158c5d",
+      "podglad": "data/podglady/foto50_dgl.jpg?v=b4c8158c5d"
+    },
+    {
+      "id": "foto51",
+      "plik": "zdjecia/foto51_gh.jpeg",
+      "tagi": [
+        "g",
+        "h"
+      ],
+      "opis": "zaniedbane ogrodzenie porośnięte mchem",
+      "lat": 52.319769,
+      "lon": 20.951525,
+      "data": "2026-12-08",
+      "wersja": "427d196a23",
+      "miniatura": "data/miniatury/foto51_gh.jpg?v=427d196a23",
+      "podglad": "data/podglady/foto51_gh.jpg?v=427d196a23"
+    },
+    {
+      "id": "foto52",
+      "plik": "zdjecia/foto52_bkc.jpeg",
+      "tagi": [
+        "b",
+        "k",
+        "c"
+      ],
+      "opis": "Bobry na Sadybie, kanał w okolicy Bernardyńskiej",
+      "lat": 52.194456,
+      "lon": 21.060925,
+      "data": "2024-05-31",
+      "wersja": "3f11d30896",
+      "miniatura": "data/miniatury/foto52_bkc.jpg?v=3f11d30896",
+      "podglad": "data/podglady/foto52_bkc.jpg?v=3f11d30896"
+    },
+    {
+      "id": "foto53",
+      "plik": "zdjecia/foto53_gb.jpeg",
+      "tagi": [
+        "g",
+        "b"
+      ],
+      "opis": "",
+      "lat": 52.319386,
+      "lon": 20.952386,
+      "data": "2026-12-08",
+      "wersja": "434caff4fa",
+      "miniatura": "data/miniatury/foto53_gb.jpg?v=434caff4fa",
+      "podglad": "data/podglady/foto53_gb.jpg?v=434caff4fa"
+    },
+    {
+      "id": "foto54",
+      "plik": "zdjecia/foto54_a.jpeg",
+      "tagi": [
+        "a"
+      ],
+      "opis": "Widok w kierunku dołu skarpy. Nie jest stromo ani wysoko ale zdaje się dość niedostępny",
+      "lat": 52.158456,
+      "lon": 21.058519,
+      "data": "2026-11-17",
+      "wersja": "1de4b3013b",
+      "miniatura": "data/miniatury/foto54_a.jpg?v=1de4b3013b",
+      "podglad": "data/podglady/foto54_a.jpg?v=1de4b3013b"
+    },
+    {
+      "id": "foto55",
+      "plik": "zdjecia/foto55_ld.jpeg",
+      "tagi": [
+        "l",
+        "d"
+      ],
+      "opis": "Śmieci już prawie na terenie rezerwatu",
+      "lat": 52.156575,
+      "lon": 21.05965,
+      "data": "2026-11-17",
+      "wersja": "f95a5f118c",
+      "miniatura": "data/miniatury/foto55_ld.jpg?v=f95a5f118c",
+      "podglad": "data/podglady/foto55_ld.jpg?v=f95a5f118c"
+    },
+    {
+      "id": "foto56",
+      "plik": "zdjecia/foto56_kf.jpeg",
+      "tagi": [
+        "k",
+        "f"
+      ],
+      "opis": "Pięknie kontrastujące z szarością otoczenia graffiti na słupie przy rzeczce",
+      "lat": 52.160617,
+      "lon": 21.056308,
+      "data": "2026-11-17",
+      "wersja": "08a4544593",
+      "miniatura": "data/miniatury/foto56_kf.jpg?v=08a4544593",
+      "podglad": "data/podglady/foto56_kf.jpg?v=08a4544593"
+    },
+    {
+      "id": "foto57",
+      "plik": "zdjecia/foto57_l.jpeg",
+      "tagi": [
+        "l"
+      ],
+      "opis": "Strefa niebezpieczna ale jednak uczęszczana",
+      "lat": 52.155633,
+      "lon": 21.060039,
+      "data": "2026-11-17",
+      "wersja": "b74e66bf78",
+      "miniatura": "data/miniatury/foto57_l.jpg?v=b74e66bf78",
+      "podglad": "data/podglady/foto57_l.jpg?v=b74e66bf78"
+    },
+    {
+      "id": "foto58",
+      "plik": "zdjecia/foto58_i.jpeg",
+      "tagi": [
+        "i"
+      ],
+      "opis": "Punkt styku miasta i niezagospodarowanej łąki, chyba jest podmokła",
+      "lat": 52.155411,
+      "lon": 21.060592,
+      "data": "2026-11-17",
+      "wersja": "a8f75cb85e",
+      "miniatura": "data/miniatury/foto58_i.jpg?v=a8f75cb85e",
+      "podglad": "data/podglady/foto58_i.jpg?v=a8f75cb85e"
+    },
+    {
+      "id": "foto59",
+      "plik": "zdjecia/foto59_ljk.jpeg",
+      "tagi": [
+        "l",
+        "j",
+        "k"
+      ],
+      "opis": "Impromptu popielniczka wykonana z jakiegoś takiego słupa.",
+      "lat": 52.230975,
+      "lon": 21.016497,
+      "data": "2026-12-04",
+      "wersja": "e5c66bf129",
+      "miniatura": "data/miniatury/foto59_ljk.jpg?v=e5c66bf129",
+      "podglad": "data/podglady/foto59_ljk.jpg?v=e5c66bf129"
+    },
+    {
+      "id": "foto60",
+      "plik": "zdjecia/foto60_ef.jpeg",
+      "tagi": [
+        "e",
+        "f"
+      ],
+      "opis": "Cmentarz elektrycznych pojazdów na wynajem.",
+      "lat": 52.2281,
+      "lon": 21.002208,
+      "data": "2026-12-01",
+      "wersja": "c04c7ddcec",
+      "miniatura": "data/miniatury/foto60_ef.jpg?v=c04c7ddcec",
+      "podglad": "data/podglady/foto60_ef.jpg?v=c04c7ddcec"
+    },
+    {
+      "id": "foto61",
+      "plik": "zdjecia/foto61_ihb.jpeg",
+      "tagi": [
+        "i",
+        "h",
+        "b"
+      ],
+      "opis": "Buda dla psa zwana czasem budynkiem wydziału sztuki mediów królewskiej akademii sztuk pięknych. Przynajmniej w przeciwieństwie do grafiki i malarstwa - nie ma tu grzyba.",
+      "lat": 52.251397,
+      "lon": 20.974833,
+      "data": "2026-11-24",
+      "wersja": "6539a68f2e",
+      "miniatura": "data/miniatury/foto61_ihb.jpg?v=6539a68f2e",
+      "podglad": "data/podglady/foto61_ihb.jpg?v=6539a68f2e"
+    },
+    {
+      "id": "foto62",
+      "plik": "zdjecia/foto62_ice.jpeg",
+      "tagi": [
+        "i",
+        "c",
+        "e"
+      ],
+      "opis": "bobry przy kładce żerańskiej",
+      "lat": 52.295642,
+      "lon": 20.983242,
+      "data": "2022-07-13",
+      "wersja": "c952dbd34b",
+      "miniatura": "data/miniatury/foto62_ice.jpg?v=c952dbd34b",
+      "podglad": "data/podglady/foto62_ice.jpg?v=c952dbd34b"
+    },
+    {
+      "id": "foto63",
+      "plik": "zdjecia/foto63_ked.jpeg",
+      "tagi": [
+        "k",
+        "e",
+        "d"
+      ],
+      "opis": "graffiti",
+      "lat": 52.212128,
+      "lon": 21.022436,
+      "data": "2024-11-11",
+      "wersja": "505f586cc3",
+      "miniatura": "data/miniatury/foto63_ked.jpg?v=505f586cc3",
+      "podglad": "data/podglady/foto63_ked.jpg?v=505f586cc3"
+    },
+    {
+      "id": "foto65",
+      "plik": "zdjecia/foto65_gh.jpeg",
+      "tagi": [
+        "g",
+        "h"
+      ],
+      "opis": "Brzegi Wisły są największym kontrastem w Warszawie. Jedna z wieżowcami, wyłożona kostką. Druga z szałasami osób w kryzysie bezdomności wyściełana błotem. Jedyne co łączy te 2 światy są mosty.",
+      "lat": 52.239564,
+      "lon": 21.038575,
+      "data": "2026-12-06",
+      "wersja": "55773e006b",
+      "miniatura": "data/miniatury/foto65_gh.jpg?v=55773e006b",
+      "podglad": "data/podglady/foto65_gh.jpg?v=55773e006b"
     }
   ],
   "bez_gps": []

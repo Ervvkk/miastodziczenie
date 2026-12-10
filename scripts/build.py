@@ -122,7 +122,9 @@ def read_exif(path):
                 lat = -lat
             if str(gps.get(3, "E")).upper().startswith("W"):
                 lon = -lon
-            out["lat"], out["lon"] = round(lat, 6), round(lon, 6)
+            # niektóre telefony przy wysyłaniu zerują położenie — (0, 0) to brak GPS
+            if lat or lon:
+                out["lat"], out["lon"] = round(lat, 6), round(lon, 6)
 
     exif_ptr = ifd0.get(0x8769)
     if exif_ptr:
