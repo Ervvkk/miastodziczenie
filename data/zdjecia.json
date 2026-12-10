@@ -17,6 +17,35 @@
       "podglad": "data/podglady/foto02_dil.jpg?v=198ba34892"
     },
     {
+      "id": "foto03",
+      "plik": "zdjecia/foto03_ela.jpeg",
+      "tagi": [
+        "e",
+        "l",
+        "a"
+      ],
+      "opis": "W sterylnym, ściśle kuratorowanym otoczeniu Starego Miasta, gdzie dominuje ruch turystyczny i brakuje spontanicznych śladów lokalnego życia, zwykły słup staje się nośnikiem ulotnej, niekontrolowanej dzikości. Wlepki nakładane warstwami przez przechodniów tworzą chaotyczny palimpsest, nad którym miasto nie ma pełnej kontroli – szybki, oddolny ślad tymczasowej obecności w zaplanowanej przestrzeni.",
+      "lat": 52.249211,
+      "lon": 21.009831,
+      "wersja": "f3ffd53b40",
+      "miniatura": "data/miniatury/foto03_ela.jpg?v=f3ffd53b40",
+      "podglad": "data/podglady/foto03_ela.jpg?v=f3ffd53b40"
+    },
+    {
+      "id": "foto04",
+      "plik": "zdjecia/foto04_cd.jpeg",
+      "tagi": [
+        "c",
+        "d"
+      ],
+      "opis": "W samym sercu Starego Miasta próżno szukać graffiti ze względu na ścisłe zarządzanie i kuratorowanie przestrzeni, ale wystarczy odejść odrobinę dalej w głąb dzielnicy, by natrafić na oddolną ekspresję na ścianach. To wyraźne napięcie między oficjalną, konserwatorską estetyką centrum a niekontrolowaną ingerencją ludzi",
+      "lat": 52.253,
+      "lon": 21.008,
+      "wersja": "c410861a08",
+      "miniatura": "data/miniatury/foto04_cd.jpg?v=c410861a08",
+      "podglad": "data/podglady/foto04_cd.jpg?v=c410861a08"
+    },
+    {
       "id": "foto05",
       "plik": "zdjecia/foto05_fcj.jpeg",
       "tagi": [
@@ -95,6 +124,52 @@
       "wersja": "9359bd93b5",
       "miniatura": "data/miniatury/foto09_fkl.jpg?v=9359bd93b5",
       "podglad": "data/podglady/foto09_fkl.jpg?v=9359bd93b5"
+    },
+    {
+      "id": "foto15",
+      "plik": "zdjecia/foto15_eg.jpeg",
+      "tagi": [
+        "e",
+        "g"
+      ],
+      "opis": "",
+      "lat": 52.20475,
+      "lon": 21.019561,
+      "data": "2026-11-13",
+      "wersja": "2f2d56a8b3",
+      "miniatura": "data/miniatury/foto15_eg.jpg?v=2f2d56a8b3",
+      "podglad": "data/podglady/foto15_eg.jpg?v=2f2d56a8b3"
+    },
+    {
+      "id": "foto17",
+      "plik": "zdjecia/foto17_fa.jpeg",
+      "tagi": [
+        "f",
+        "a"
+      ],
+      "opis": "",
+      "lat": 52.241239,
+      "lon": 21.106331,
+      "data": "2026-08-02",
+      "wersja": "c6455eaa51",
+      "miniatura": "data/miniatury/foto17_fa.jpg?v=c6455eaa51",
+      "podglad": "data/podglady/foto17_fa.jpg?v=c6455eaa51"
+    },
+    {
+      "id": "foto20",
+      "plik": "zdjecia/foto20_ldk.jpeg",
+      "tagi": [
+        "l",
+        "d",
+        "k"
+      ],
+      "opis": "",
+      "lat": 52.205161,
+      "lon": 21.019461,
+      "data": "2026-11-13",
+      "wersja": "228255855b",
+      "miniatura": "data/miniatury/foto20_ldk.jpg?v=228255855b",
+      "podglad": "data/podglady/foto20_ldk.jpg?v=228255855b"
     },
     {
       "id": "foto23",
@@ -243,6 +318,51 @@
       "wersja": "f0d6cf0e65",
       "miniatura": "data/miniatury/foto32_fa.jpg?v=f0d6cf0e65",
       "podglad": "data/podglady/foto32_fa.jpg?v=f0d6cf0e65"
+    },
+    {
+      "id": "foto37",
+      "plik": "zdjecia/foto37_k.jpeg",
+      "tagi": [
+        "k"
+      ],
+      "opis": "dziki spacerujące aleją wojska Polskiego, grupa liczyła 6 dzików.",
+      "lat": 52.264,
+      "lon": 20.9915,
+      "data": "2026-12-08",
+      "wersja": "9b8e03873b",
+      "miniatura": "data/miniatury/foto37_k.jpg?v=9b8e03873b",
+      "podglad": "data/podglady/foto37_k.jpg?v=9b8e03873b"
+    },
+    {
+      "id": "foto38",
+      "plik": "zdjecia/foto38_de.jpeg",
+      "tagi": [
+        "d",
+        "e"
+      ],
+      "opis": ",,sprzedaż chodnikowa” pod halą mirowską",
+      "lat": 52.238831,
+      "lon": 20.997361,
+      "data": "2026-11-14",
+      "wersja": "178611f80c",
+      "miniatura": "data/miniatury/foto38_de.jpg?v=178611f80c",
+      "podglad": "data/podglady/foto38_de.jpg?v=178611f80c"
+    },
+    {
+      "id": "foto40",
+      "plik": "zdjecia/foto40_hgi.jpeg",
+      "tagi": [
+        "h",
+        "g",
+        "i"
+      ],
+      "opis": "pustostan na Pradze stał się ostoją dzikości",
+      "lat": 52.254,
+      "lon": 21.038,
+      "data": "2026-12-08",
+      "wersja": "e30f0a19b1",
+      "miniatura": "data/miniatury/foto40_hgi.jpg?v=e30f0a19b1",
+      "podglad": "data/podglady/foto40_hgi.jpg?v=e30f0a19b1"
     },
     {
       "id": "foto41",
@@ -591,6 +711,85 @@
       "wersja": "55773e006b",
       "miniatura": "data/miniatury/foto65_gh.jpg?v=55773e006b",
       "podglad": "data/podglady/foto65_gh.jpg?v=55773e006b"
+    },
+    {
+      "id": "foto66",
+      "plik": "zdjecia/foto66_lfg.jpeg",
+      "tagi": [
+        "l",
+        "f",
+        "g"
+      ],
+      "opis": "Krater na Żoliborzu. Gdy przyjrzymy się dokładnie, zauważymy płynacy strumień wody pod betonową jezdnią - natura odzyskuje powoli siłę.",
+      "lat": 52.269,
+      "lon": 20.985,
+      "data": "2026-12-09",
+      "wersja": "bc756c2fc7",
+      "miniatura": "data/miniatury/foto66_lfg.jpg?v=bc756c2fc7",
+      "podglad": "data/podglady/foto66_lfg.jpg?v=bc756c2fc7"
+    },
+    {
+      "id": "foto67",
+      "plik": "zdjecia/foto67_kcb.jpeg",
+      "tagi": [
+        "k",
+        "c",
+        "b"
+      ],
+      "opis": "Podczas nocnego foto-polowania po Warszawie (między 20:00 a północą) natknąłem się na stado dzików, które zupełnie bez pośpiechu korzystało z wyznaczonego przejścia dla pieszych. Zestawienie eleganckiej, miejskiej stylizacji z dzikimi zwierzętami na pasach idealnie pokazuje, jak bardzo obie strony oswoiły się ze swoją obecnością – dziki traktowały mnie jak zwykły element krajobrazu, a granica między tym, co „cywilizowane” a „dzikie”, całkowicie się tu zatarła:)",
+      "lat": 52.291,
+      "lon": 20.949,
+      "data": "2026-11-17",
+      "wersja": "b18b21ddba",
+      "miniatura": "data/miniatury/foto67_kcb.jpg?v=b18b21ddba",
+      "podglad": "data/podglady/foto67_kcb.jpg?v=b18b21ddba"
+    },
+    {
+      "id": "foto68",
+      "plik": "zdjecia/foto68_ca.jpeg",
+      "tagi": [
+        "c",
+        "a"
+      ],
+      "opis": "Spotkanie z lisem wywołuje mieszane uczucia – z jednej strony fascynację, a z drugiej naturalną czujność i lekki niepokój związany choćby z ryzykiem wścieklizny.",
+      "lat": 52.2926,
+      "lon": 20.953,
+      "data": "2026-11-17",
+      "wersja": "5e242a3e2c",
+      "miniatura": "data/miniatury/foto68_ca.jpg?v=5e242a3e2c",
+      "podglad": "data/podglady/foto68_ca.jpg?v=5e242a3e2c"
+    },
+    {
+      "id": "foto69",
+      "plik": "zdjecia/foto69_bka.jpeg",
+      "tagi": [
+        "b",
+        "k",
+        "a"
+      ],
+      "opis": "To liczne stado dzików spotkałem podczas nocnego obchodu pod wiaduktem, w samym środku węzła tramwajowo-drogowego. Zwierzęta wędrowały tamtędy jak przez naturalny leśny wąwóz, zupełnie ignorując betonowe bariery i miejską infrastrukturę – to dla mnie najlepszy przykład „nieplanowanej anarchii”, w której natura przejmuje przestrzeń zaprojektowaną wyłącznie dla ludzi.",
+      "lat": 52.2748,
+      "lon": 20.9667,
+      "data": "2026-11-16",
+      "wersja": "4044a84cba",
+      "miniatura": "data/miniatury/foto69_bka.jpg?v=4044a84cba",
+      "podglad": "data/podglady/foto69_bka.jpg?v=4044a84cba"
+    },
+    {
+      "id": "foto70",
+      "plik": "zdjecia/foto70_ecb.jpeg",
+      "tagi": [
+        "e",
+        "c",
+        "b"
+      ],
+      "opis": "Tego jeża wypatrzyłem podczas wieczornej obserwacji tuż obok głośnej, wielopasmowej trasy w Warszawie. Mimo huku samochodów i wszędobylskiego betonu zwierzę wykorzystywało wąski pas trawy między jezdniami jako swój nieformalny korytarz ekologiczny – to świetny dowód na to, że przyroda potrafi przetrwać nawet na najmniejszym marginesie zieleni pod kołami cywilizacji.",
+      "lat": 52.2746,
+      "lon": 20.9672,
+      "data": "2026-11-17",
+      "wersja": "3b19f55e24",
+      "miniatura": "data/miniatury/foto70_ecb.jpg?v=3b19f55e24",
+      "podglad": "data/podglady/foto70_ecb.jpg?v=3b19f55e24"
     }
   ],
   "bez_gps": []
