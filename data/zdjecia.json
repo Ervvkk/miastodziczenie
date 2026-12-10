@@ -126,6 +126,21 @@
       "podglad": "data/podglady/foto09_fkl.jpg?v=9359bd93b5"
     },
     {
+      "id": "foto10",
+      "plik": "zdjecia/foto10_ef.jpeg",
+      "tagi": [
+        "e",
+        "f"
+      ],
+      "opis": "Przed opuszczeniem pociągu prosimy pamiętać o zabraniu bagażu.",
+      "lat": 52.219911,
+      "lon": 21.014672,
+      "data": "2026-12-07",
+      "wersja": "ca999490f4",
+      "miniatura": "data/miniatury/foto10_ef.jpg?v=ca999490f4",
+      "podglad": "data/podglady/foto10_ef.jpg?v=ca999490f4"
+    },
+    {
       "id": "foto15",
       "plik": "zdjecia/foto15_eg.jpeg",
       "tagi": [
