@@ -141,6 +141,68 @@
       "podglad": "data/podglady/foto10_ef.jpg?v=df28accd83"
     },
     {
+      "id": "foto11",
+      "plik": "zdjecia/foto11_ef.jpeg",
+      "tagi": [
+        "e",
+        "f"
+      ],
+      "opis": "",
+      "lat": 52.154239,
+      "lon": 21.037608,
+      "data": "2026-12-07",
+      "wersja": "0a54ffec26",
+      "miniatura": "data/miniatury/foto11_ef.jpg?v=0a54ffec26",
+      "podglad": "data/podglady/foto11_ef.jpg?v=0a54ffec26"
+    },
+    {
+      "id": "foto12",
+      "plik": "zdjecia/foto12_ecf.jpeg",
+      "tagi": [
+        "e",
+        "c",
+        "f"
+      ],
+      "opis": "",
+      "lat": 52.239389,
+      "lon": 21.016403,
+      "data": "2026-12-07",
+      "wersja": "29b2475306",
+      "miniatura": "data/miniatury/foto12_ecf.jpg?v=29b2475306",
+      "podglad": "data/podglady/foto12_ecf.jpg?v=29b2475306"
+    },
+    {
+      "id": "foto13",
+      "plik": "zdjecia/foto13_bfl.jpeg",
+      "tagi": [
+        "b",
+        "f",
+        "l"
+      ],
+      "opis": "",
+      "lat": 52.232644,
+      "lon": 21.016119,
+      "data": "2026-10-16",
+      "wersja": "95b39357d4",
+      "miniatura": "data/miniatury/foto13_bfl.jpg?v=95b39357d4",
+      "podglad": "data/podglady/foto13_bfl.jpg?v=95b39357d4"
+    },
+    {
+      "id": "foto14",
+      "plik": "zdjecia/foto14_bec.jpeg",
+      "tagi": [
+        "b",
+        "e",
+        "c"
+      ],
+      "opis": "Przystanki to ciekawe miejsca. Można na nich znaleźć wszystko co dobrze pokazuje to zdjęcie. Jako ciekawostkę mogę dodać, że mijając to miejsce dwie godziny później zniknęły New Balance'y. Możliwe że właściciel sobie o nich przypomniał lub znalazły nowego gospodarza.",
+      "lat": 52.202425,
+      "lon": 21.133633,
+      "wersja": "7d7de44384",
+      "miniatura": "data/miniatury/foto14_bec.jpg?v=7d7de44384",
+      "podglad": "data/podglady/foto14_bec.jpg?v=7d7de44384"
+    },
+    {
       "id": "foto15",
       "plik": "zdjecia/foto15_eg.jpeg",
       "tagi": [
@@ -156,6 +218,21 @@
       "podglad": "data/podglady/foto15_eg.jpg?v=2f2d56a8b3"
     },
     {
+      "id": "foto16",
+      "plik": "zdjecia/foto16_ea.jpeg",
+      "tagi": [
+        "e",
+        "a"
+      ],
+      "opis": "",
+      "lat": 52.221739,
+      "lon": 21.042233,
+      "data": "2026-10-03",
+      "wersja": "d8042cf1b4",
+      "miniatura": "data/miniatury/foto16_ea.jpg?v=d8042cf1b4",
+      "podglad": "data/podglady/foto16_ea.jpg?v=d8042cf1b4"
+    },
+    {
       "id": "foto17",
       "plik": "zdjecia/foto17_fa.jpeg",
       "tagi": [
@@ -169,6 +246,35 @@
       "wersja": "c6455eaa51",
       "miniatura": "data/miniatury/foto17_fa.jpg?v=c6455eaa51",
       "podglad": "data/podglady/foto17_fa.jpg?v=c6455eaa51"
+    },
+    {
+      "id": "foto18",
+      "plik": "zdjecia/foto18_af.jpeg",
+      "tagi": [
+        "a",
+        "f"
+      ],
+      "opis": "",
+      "lat": 52.243586,
+      "lon": 21.060953,
+      "data": "2026-08-02",
+      "wersja": "41f6a82580",
+      "miniatura": "data/miniatury/foto18_af.jpg?v=41f6a82580",
+      "podglad": "data/podglady/foto18_af.jpg?v=41f6a82580"
+    },
+    {
+      "id": "foto19",
+      "plik": "zdjecia/foto19_a.jpeg",
+      "tagi": [
+        "a"
+      ],
+      "opis": "Kocia dzikość zamknięta w domu",
+      "lat": 52.244383,
+      "lon": 21.093981,
+      "data": "2026-07-26",
+      "wersja": "44710b4a1e",
+      "miniatura": "data/miniatury/foto19_a.jpg?v=44710b4a1e",
+      "podglad": "data/podglady/foto19_a.jpg?v=44710b4a1e"
     },
     {
       "id": "foto20",
@@ -788,6 +894,20 @@
       "wersja": "505f586cc3",
       "miniatura": "data/miniatury/foto63_ked.jpg?v=505f586cc3",
       "podglad": "data/podglady/foto63_ked.jpg?v=505f586cc3"
+    },
+    {
+      "id": "foto64",
+      "plik": "zdjecia/foto64_h.jpeg",
+      "tagi": [
+        "h"
+      ],
+      "opis": "",
+      "lat": 52.155389,
+      "lon": 21.032892,
+      "data": "2026-12-09",
+      "wersja": "ae8f671bb9",
+      "miniatura": "data/miniatury/foto64_h.jpg?v=ae8f671bb9",
+      "podglad": "data/podglady/foto64_h.jpg?v=ae8f671bb9"
     },
     {
       "id": "foto65",
